@@ -1,5 +1,3 @@
-# Kids PC Software Setup & Initial Configuration
-
 ## Section One: Windows Setup on a NEW PC. If setting up on AWE PC skip to section Two.
 section Two.
 1. Factory reset PC
